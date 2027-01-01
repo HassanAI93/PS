@@ -1,0 +1,17 @@
+/* === [BLOCK 1: إعدادات Tailwind والتنسيق العام] === */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.num-en {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-variant-numeric: tabular-nums;
+}
+/* === [/BLOCK 1] === */
